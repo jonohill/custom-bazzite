@@ -14,4 +14,4 @@ RUN systemctl --root=/ enable cockpit.socket && \
     systemctl --root=/ enable docker && \
     systemctl --root=/ enable kopia
 
-RUN ostree container commit
+RUN bootc container lint
