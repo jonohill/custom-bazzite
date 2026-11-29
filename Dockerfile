@@ -1,4 +1,4 @@
-FROM ghcr.io/ublue-os/bazzite-deck-gnome:44.20261026
+FROM ghcr.io/ublue-os/bazzite-deck-gnome:45.20261125
 
 COPY root/ /
 
@@ -14,4 +14,4 @@ RUN systemctl --root=/ enable cockpit.socket && \
     systemctl --root=/ enable docker && \
     systemctl --root=/ enable kopia
 
-RUN ostree container commit
+RUN bootc container lint
