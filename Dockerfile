@@ -1,4 +1,4 @@
-FROM ghcr.io/ublue-os/bazzite-deck-gnome:45.20261221
+FROM ghcr.io/ublue-os/bazzite-deck-gnome:45.20261228
 
 COPY root/ /
 
